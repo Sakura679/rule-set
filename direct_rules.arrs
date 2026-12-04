@@ -4,12 +4,12 @@ name = direct_rules
 routing = 1
 
 # domain
+1, api.cloudflare.com
 
 # domain_suffix
 2, cycani.org
 2, cycanime.com
 2, cycmedia.net
-2, cloudflare.com
 
 # domain_keyword
 3, bf8bf

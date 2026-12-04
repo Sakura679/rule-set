@@ -10,10 +10,10 @@
       "domain_suffix": [
         "cycani.org",
         "cycanime.com",
-        "cycmedia.net",
-        "cloudflare.com"
+        "cycmedia.net"
       ],
       "domain": [
+        "api.cloudflare.com"
       ]
     }
   ]
